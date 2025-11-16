@@ -2,6 +2,7 @@ Retro AR Pixel Shooter: Hand-Tracking Defense
 
 Welcome to the Retro AR Pixel Shooter, a fast-paced, augmented reality experience that turns your workspace into a neon-drenched arcade battleground! Utilize your webcam and hand gestures to aim and fire at invading pixel targets before the time runs out.
 
+RUN BY  python integrated_shooter.py 
 🎮 Core Gameplay
 
 The game uses hand-tracking technology (MediaPipe) to map your hand movements directly onto the screen, blending the digital action with your real-world environment.
